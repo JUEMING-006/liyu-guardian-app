@@ -1,0 +1,239 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.liyu.guardian"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="35" />
+10
+11    <!-- 网络通信 -->
+12    <uses-permission android:name="android.permission.INTERNET" />
+12-->C:\Users\jueming\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a3906d3b1a85fe26515500f\liyu-guardian-app\app\src\main\AndroidManifest.xml:6:5-67
+12-->C:\Users\jueming\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a3906d3b1a85fe26515500f\liyu-guardian-app\app\src\main\AndroidManifest.xml:6:22-64
+13    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+13-->C:\Users\jueming\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a3906d3b1a85fe26515500f\liyu-guardian-app\app\src\main\AndroidManifest.xml:7:5-79
+13-->C:\Users\jueming\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a3906d3b1a85fe26515500f\liyu-guardian-app\app\src\main\AndroidManifest.xml:7:22-76
+14
+15    <!-- 定位权限（用于守护老人位置） -->
+16    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+16-->C:\Users\jueming\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a3906d3b1a85fe26515500f\liyu-guardian-app\app\src\main\AndroidManifest.xml:10:5-79
+16-->C:\Users\jueming\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a3906d3b1a85fe26515500f\liyu-guardian-app\app\src\main\AndroidManifest.xml:10:22-76
+17    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+17-->C:\Users\jueming\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a3906d3b1a85fe26515500f\liyu-guardian-app\app\src\main\AndroidManifest.xml:11:5-81
+17-->C:\Users\jueming\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a3906d3b1a85fe26515500f\liyu-guardian-app\app\src\main\AndroidManifest.xml:11:22-78
+18    <uses-permission android:name="android.permission.ACCESS_BACKGROUND_LOCATION" />
+18-->C:\Users\jueming\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a3906d3b1a85fe26515500f\liyu-guardian-app\app\src\main\AndroidManifest.xml:12:5-85
+18-->C:\Users\jueming\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a3906d3b1a85fe26515500f\liyu-guardian-app\app\src\main\AndroidManifest.xml:12:22-82
+19
+20    <!-- 蓝牙（与手环通信） -->
+21    <uses-permission android:name="android.permission.BLUETOOTH" />
+21-->C:\Users\jueming\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a3906d3b1a85fe26515500f\liyu-guardian-app\app\src\main\AndroidManifest.xml:15:5-68
+21-->C:\Users\jueming\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a3906d3b1a85fe26515500f\liyu-guardian-app\app\src\main\AndroidManifest.xml:15:22-65
+22    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" />
+22-->C:\Users\jueming\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a3906d3b1a85fe26515500f\liyu-guardian-app\app\src\main\AndroidManifest.xml:16:5-74
+22-->C:\Users\jueming\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a3906d3b1a85fe26515500f\liyu-guardian-app\app\src\main\AndroidManifest.xml:16:22-71
+23    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+23-->C:\Users\jueming\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a3906d3b1a85fe26515500f\liyu-guardian-app\app\src\main\AndroidManifest.xml:17:5-76
+23-->C:\Users\jueming\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a3906d3b1a85fe26515500f\liyu-guardian-app\app\src\main\AndroidManifest.xml:17:22-73
+24    <uses-permission android:name="android.permission.BLUETOOTH_SCAN" />
+24-->C:\Users\jueming\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a3906d3b1a85fe26515500f\liyu-guardian-app\app\src\main\AndroidManifest.xml:18:5-73
+24-->C:\Users\jueming\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a3906d3b1a85fe26515500f\liyu-guardian-app\app\src\main\AndroidManifest.xml:18:22-70
+25
+26    <!-- 震动（预警提醒） -->
+27    <uses-permission android:name="android.permission.VIBRATE" />
+27-->C:\Users\jueming\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a3906d3b1a85fe26515500f\liyu-guardian-app\app\src\main\AndroidManifest.xml:21:5-66
+27-->C:\Users\jueming\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a3906d3b1a85fe26515500f\liyu-guardian-app\app\src\main\AndroidManifest.xml:21:22-63
+28
+29    <!-- 通知（预警推送，Android 13+ 需运行时申请） -->
+30    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+30-->C:\Users\jueming\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a3906d3b1a85fe26515500f\liyu-guardian-app\app\src\main\AndroidManifest.xml:24:5-77
+30-->C:\Users\jueming\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a3906d3b1a85fe26515500f\liyu-guardian-app\app\src\main\AndroidManifest.xml:24:22-74
+31
+32    <!-- 前台服务（后台保活定位） -->
+33    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+33-->C:\Users\jueming\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a3906d3b1a85fe26515500f\liyu-guardian-app\app\src\main\AndroidManifest.xml:27:5-77
+33-->C:\Users\jueming\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a3906d3b1a85fe26515500f\liyu-guardian-app\app\src\main\AndroidManifest.xml:27:22-74
+34    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_LOCATION" />
+34-->C:\Users\jueming\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a3906d3b1a85fe26515500f\liyu-guardian-app\app\src\main\AndroidManifest.xml:28:5-86
+34-->C:\Users\jueming\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a3906d3b1a85fe26515500f\liyu-guardian-app\app\src\main\AndroidManifest.xml:28:22-83
+35
+36    <permission
+36-->[androidx.core:core:1.13.1] C:\Users\jueming\.gradle\caches\8.9\transforms\2d8387366f50aa133a9212196c39e87f\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+37        android:name="com.liyu.guardian.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+37-->[androidx.core:core:1.13.1] C:\Users\jueming\.gradle\caches\8.9\transforms\2d8387366f50aa133a9212196c39e87f\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+38        android:protectionLevel="signature" />
+38-->[androidx.core:core:1.13.1] C:\Users\jueming\.gradle\caches\8.9\transforms\2d8387366f50aa133a9212196c39e87f\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+39
+40    <uses-permission android:name="com.liyu.guardian.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+40-->[androidx.core:core:1.13.1] C:\Users\jueming\.gradle\caches\8.9\transforms\2d8387366f50aa133a9212196c39e87f\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+40-->[androidx.core:core:1.13.1] C:\Users\jueming\.gradle\caches\8.9\transforms\2d8387366f50aa133a9212196c39e87f\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+41
+42    <supports-screens
+42-->[org.osmdroid:osmdroid-android:6.1.20] C:\Users\jueming\.gradle\caches\8.9\transforms\1050e048572fb2cb55982e4253722ea8\transformed\osmdroid-android-6.1.20\AndroidManifest.xml:9:5-12:40
+43        android:anyDensity="true"
+43-->[org.osmdroid:osmdroid-android:6.1.20] C:\Users\jueming\.gradle\caches\8.9\transforms\1050e048572fb2cb55982e4253722ea8\transformed\osmdroid-android-6.1.20\AndroidManifest.xml:10:9-34
+44        android:largeScreens="true"
+44-->[org.osmdroid:osmdroid-android:6.1.20] C:\Users\jueming\.gradle\caches\8.9\transforms\1050e048572fb2cb55982e4253722ea8\transformed\osmdroid-android-6.1.20\AndroidManifest.xml:11:9-36
+45        android:normalScreens="true" />
+45-->[org.osmdroid:osmdroid-android:6.1.20] C:\Users\jueming\.gradle\caches\8.9\transforms\1050e048572fb2cb55982e4253722ea8\transformed\osmdroid-android-6.1.20\AndroidManifest.xml:12:9-37
+46
+47    <uses-feature
+47-->[org.osmdroid:osmdroid-android:6.1.20] C:\Users\jueming\.gradle\caches\8.9\transforms\1050e048572fb2cb55982e4253722ea8\transformed\osmdroid-android-6.1.20\AndroidManifest.xml:14:5-16:36
+48        android:name="android.hardware.location.network"
+48-->[org.osmdroid:osmdroid-android:6.1.20] C:\Users\jueming\.gradle\caches\8.9\transforms\1050e048572fb2cb55982e4253722ea8\transformed\osmdroid-android-6.1.20\AndroidManifest.xml:15:9-57
+49        android:required="false" />
+49-->[org.osmdroid:osmdroid-android:6.1.20] C:\Users\jueming\.gradle\caches\8.9\transforms\1050e048572fb2cb55982e4253722ea8\transformed\osmdroid-android-6.1.20\AndroidManifest.xml:16:9-33
+50    <uses-feature
+50-->[org.osmdroid:osmdroid-android:6.1.20] C:\Users\jueming\.gradle\caches\8.9\transforms\1050e048572fb2cb55982e4253722ea8\transformed\osmdroid-android-6.1.20\AndroidManifest.xml:17:5-19:36
+51        android:name="android.hardware.location.gps"
+51-->[org.osmdroid:osmdroid-android:6.1.20] C:\Users\jueming\.gradle\caches\8.9\transforms\1050e048572fb2cb55982e4253722ea8\transformed\osmdroid-android-6.1.20\AndroidManifest.xml:18:9-53
+52        android:required="false" />
+52-->[org.osmdroid:osmdroid-android:6.1.20] C:\Users\jueming\.gradle\caches\8.9\transforms\1050e048572fb2cb55982e4253722ea8\transformed\osmdroid-android-6.1.20\AndroidManifest.xml:19:9-33
+53    <uses-feature
+53-->[org.osmdroid:osmdroid-android:6.1.20] C:\Users\jueming\.gradle\caches\8.9\transforms\1050e048572fb2cb55982e4253722ea8\transformed\osmdroid-android-6.1.20\AndroidManifest.xml:20:5-22:36
+54        android:name="android.hardware.telephony"
+54-->[org.osmdroid:osmdroid-android:6.1.20] C:\Users\jueming\.gradle\caches\8.9\transforms\1050e048572fb2cb55982e4253722ea8\transformed\osmdroid-android-6.1.20\AndroidManifest.xml:21:9-50
+55        android:required="false" />
+55-->[org.osmdroid:osmdroid-android:6.1.20] C:\Users\jueming\.gradle\caches\8.9\transforms\1050e048572fb2cb55982e4253722ea8\transformed\osmdroid-android-6.1.20\AndroidManifest.xml:22:9-33
+56    <uses-feature
+56-->[org.osmdroid:osmdroid-android:6.1.20] C:\Users\jueming\.gradle\caches\8.9\transforms\1050e048572fb2cb55982e4253722ea8\transformed\osmdroid-android-6.1.20\AndroidManifest.xml:23:5-25:36
+57        android:name="android.hardware.wifi"
+57-->[org.osmdroid:osmdroid-android:6.1.20] C:\Users\jueming\.gradle\caches\8.9\transforms\1050e048572fb2cb55982e4253722ea8\transformed\osmdroid-android-6.1.20\AndroidManifest.xml:24:9-45
+58        android:required="false" />
+58-->[org.osmdroid:osmdroid-android:6.1.20] C:\Users\jueming\.gradle\caches\8.9\transforms\1050e048572fb2cb55982e4253722ea8\transformed\osmdroid-android-6.1.20\AndroidManifest.xml:25:9-33
+59
+60    <application
+60-->C:\Users\jueming\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a3906d3b1a85fe26515500f\liyu-guardian-app\app\src\main\AndroidManifest.xml:30:5-59:19
+61        android:name="com.liyu.guardian.GuardianApplication"
+61-->C:\Users\jueming\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a3906d3b1a85fe26515500f\liyu-guardian-app\app\src\main\AndroidManifest.xml:31:9-44
+62        android:allowBackup="true"
+62-->C:\Users\jueming\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a3906d3b1a85fe26515500f\liyu-guardian-app\app\src\main\AndroidManifest.xml:32:9-35
+63        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+63-->[androidx.core:core:1.13.1] C:\Users\jueming\.gradle\caches\8.9\transforms\2d8387366f50aa133a9212196c39e87f\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+64        android:dataExtractionRules="@xml/data_extraction_rules"
+64-->C:\Users\jueming\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a3906d3b1a85fe26515500f\liyu-guardian-app\app\src\main\AndroidManifest.xml:33:9-65
+65        android:debuggable="true"
+66        android:extractNativeLibs="false"
+67        android:fullBackupContent="@xml/backup_rules"
+67-->C:\Users\jueming\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a3906d3b1a85fe26515500f\liyu-guardian-app\app\src\main\AndroidManifest.xml:34:9-54
+68        android:icon="@mipmap/ic_launcher"
+68-->C:\Users\jueming\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a3906d3b1a85fe26515500f\liyu-guardian-app\app\src\main\AndroidManifest.xml:35:9-43
+69        android:label="@string/app_name"
+69-->C:\Users\jueming\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a3906d3b1a85fe26515500f\liyu-guardian-app\app\src\main\AndroidManifest.xml:36:9-41
+70        android:roundIcon="@mipmap/ic_launcher_round"
+70-->C:\Users\jueming\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a3906d3b1a85fe26515500f\liyu-guardian-app\app\src\main\AndroidManifest.xml:37:9-54
+71        android:supportsRtl="true"
+71-->C:\Users\jueming\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a3906d3b1a85fe26515500f\liyu-guardian-app\app\src\main\AndroidManifest.xml:38:9-35
+72        android:theme="@style/Theme.LiyuGuardian" >
+72-->C:\Users\jueming\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a3906d3b1a85fe26515500f\liyu-guardian-app\app\src\main\AndroidManifest.xml:39:9-50
+73        <activity
+73-->C:\Users\jueming\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a3906d3b1a85fe26515500f\liyu-guardian-app\app\src\main\AndroidManifest.xml:42:9-51:20
+74            android:name="com.liyu.guardian.MainActivity"
+74-->C:\Users\jueming\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a3906d3b1a85fe26515500f\liyu-guardian-app\app\src\main\AndroidManifest.xml:43:13-41
+75            android:exported="true"
+75-->C:\Users\jueming\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a3906d3b1a85fe26515500f\liyu-guardian-app\app\src\main\AndroidManifest.xml:44:13-36
+76            android:label="@string/app_name"
+76-->C:\Users\jueming\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a3906d3b1a85fe26515500f\liyu-guardian-app\app\src\main\AndroidManifest.xml:45:13-45
+77            android:theme="@style/Theme.LiyuGuardian" >
+77-->C:\Users\jueming\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a3906d3b1a85fe26515500f\liyu-guardian-app\app\src\main\AndroidManifest.xml:46:13-54
+78            <intent-filter>
+78-->C:\Users\jueming\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a3906d3b1a85fe26515500f\liyu-guardian-app\app\src\main\AndroidManifest.xml:47:13-50:29
+79                <action android:name="android.intent.action.MAIN" />
+79-->C:\Users\jueming\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a3906d3b1a85fe26515500f\liyu-guardian-app\app\src\main\AndroidManifest.xml:48:17-69
+79-->C:\Users\jueming\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a3906d3b1a85fe26515500f\liyu-guardian-app\app\src\main\AndroidManifest.xml:48:25-66
+80
+81                <category android:name="android.intent.category.LAUNCHER" />
+81-->C:\Users\jueming\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a3906d3b1a85fe26515500f\liyu-guardian-app\app\src\main\AndroidManifest.xml:49:17-77
+81-->C:\Users\jueming\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a3906d3b1a85fe26515500f\liyu-guardian-app\app\src\main\AndroidManifest.xml:49:27-74
+82            </intent-filter>
+83        </activity>
+84
+85        <!-- 前台定位服务（后续迭代接入真实定位时启用） -->
+86        <service
+86-->C:\Users\jueming\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a3906d3b1a85fe26515500f\liyu-guardian-app\app\src\main\AndroidManifest.xml:54:9-58:56
+87            android:name="com.liyu.guardian.service.LocationService"
+87-->C:\Users\jueming\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a3906d3b1a85fe26515500f\liyu-guardian-app\app\src\main\AndroidManifest.xml:55:13-52
+88            android:enabled="true"
+88-->C:\Users\jueming\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a3906d3b1a85fe26515500f\liyu-guardian-app\app\src\main\AndroidManifest.xml:56:13-35
+89            android:exported="false"
+89-->C:\Users\jueming\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a3906d3b1a85fe26515500f\liyu-guardian-app\app\src\main\AndroidManifest.xml:57:13-37
+90            android:foregroundServiceType="location" />
+90-->C:\Users\jueming\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a3906d3b1a85fe26515500f\liyu-guardian-app\app\src\main\AndroidManifest.xml:58:13-53
+91
+92        <provider
+92-->[androidx.emoji2:emoji2:1.3.0] C:\Users\jueming\.gradle\caches\8.9\transforms\1d1884207e329c1034757de9a1a96f6f\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+93            android:name="androidx.startup.InitializationProvider"
+93-->[androidx.emoji2:emoji2:1.3.0] C:\Users\jueming\.gradle\caches\8.9\transforms\1d1884207e329c1034757de9a1a96f6f\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+94            android:authorities="com.liyu.guardian.androidx-startup"
+94-->[androidx.emoji2:emoji2:1.3.0] C:\Users\jueming\.gradle\caches\8.9\transforms\1d1884207e329c1034757de9a1a96f6f\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+95            android:exported="false" >
+95-->[androidx.emoji2:emoji2:1.3.0] C:\Users\jueming\.gradle\caches\8.9\transforms\1d1884207e329c1034757de9a1a96f6f\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+96            <meta-data
+96-->[androidx.emoji2:emoji2:1.3.0] C:\Users\jueming\.gradle\caches\8.9\transforms\1d1884207e329c1034757de9a1a96f6f\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+97                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+97-->[androidx.emoji2:emoji2:1.3.0] C:\Users\jueming\.gradle\caches\8.9\transforms\1d1884207e329c1034757de9a1a96f6f\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+98                android:value="androidx.startup" />
+98-->[androidx.emoji2:emoji2:1.3.0] C:\Users\jueming\.gradle\caches\8.9\transforms\1d1884207e329c1034757de9a1a96f6f\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+99            <meta-data
+99-->[androidx.lifecycle:lifecycle-process:2.8.6] C:\Users\jueming\.gradle\caches\8.9\transforms\341331fd15388725581f6a58e952f278\transformed\lifecycle-process-2.8.6\AndroidManifest.xml:29:13-31:52
+100                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+100-->[androidx.lifecycle:lifecycle-process:2.8.6] C:\Users\jueming\.gradle\caches\8.9\transforms\341331fd15388725581f6a58e952f278\transformed\lifecycle-process-2.8.6\AndroidManifest.xml:30:17-78
+101                android:value="androidx.startup" />
+101-->[androidx.lifecycle:lifecycle-process:2.8.6] C:\Users\jueming\.gradle\caches\8.9\transforms\341331fd15388725581f6a58e952f278\transformed\lifecycle-process-2.8.6\AndroidManifest.xml:31:17-49
+102            <meta-data
+102-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\jueming\.gradle\caches\8.9\transforms\73bfe6cbdad0dfb656091f709847d1a7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+103                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+103-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\jueming\.gradle\caches\8.9\transforms\73bfe6cbdad0dfb656091f709847d1a7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+104                android:value="androidx.startup" />
+104-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\jueming\.gradle\caches\8.9\transforms\73bfe6cbdad0dfb656091f709847d1a7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+105        </provider>
+106
+107        <activity
+107-->[androidx.compose.ui:ui-tooling-android:1.7.3] C:\Users\jueming\.gradle\caches\8.9\transforms\7d1c8bee9e1fb4b83504f4f2c75b5190\transformed\ui-tooling-release\AndroidManifest.xml:23:9-25:39
+108            android:name="androidx.compose.ui.tooling.PreviewActivity"
+108-->[androidx.compose.ui:ui-tooling-android:1.7.3] C:\Users\jueming\.gradle\caches\8.9\transforms\7d1c8bee9e1fb4b83504f4f2c75b5190\transformed\ui-tooling-release\AndroidManifest.xml:24:13-71
+109            android:exported="true" />
+109-->[androidx.compose.ui:ui-tooling-android:1.7.3] C:\Users\jueming\.gradle\caches\8.9\transforms\7d1c8bee9e1fb4b83504f4f2c75b5190\transformed\ui-tooling-release\AndroidManifest.xml:25:13-36
+110
+111        <receiver
+111-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\jueming\.gradle\caches\8.9\transforms\73bfe6cbdad0dfb656091f709847d1a7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+112            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+112-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\jueming\.gradle\caches\8.9\transforms\73bfe6cbdad0dfb656091f709847d1a7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+113            android:directBootAware="false"
+113-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\jueming\.gradle\caches\8.9\transforms\73bfe6cbdad0dfb656091f709847d1a7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+114            android:enabled="true"
+114-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\jueming\.gradle\caches\8.9\transforms\73bfe6cbdad0dfb656091f709847d1a7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+115            android:exported="true"
+115-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\jueming\.gradle\caches\8.9\transforms\73bfe6cbdad0dfb656091f709847d1a7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+116            android:permission="android.permission.DUMP" >
+116-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\jueming\.gradle\caches\8.9\transforms\73bfe6cbdad0dfb656091f709847d1a7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+117            <intent-filter>
+117-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\jueming\.gradle\caches\8.9\transforms\73bfe6cbdad0dfb656091f709847d1a7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+118                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+118-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\jueming\.gradle\caches\8.9\transforms\73bfe6cbdad0dfb656091f709847d1a7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+118-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\jueming\.gradle\caches\8.9\transforms\73bfe6cbdad0dfb656091f709847d1a7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+119            </intent-filter>
+120            <intent-filter>
+120-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\jueming\.gradle\caches\8.9\transforms\73bfe6cbdad0dfb656091f709847d1a7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+121                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+121-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\jueming\.gradle\caches\8.9\transforms\73bfe6cbdad0dfb656091f709847d1a7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+121-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\jueming\.gradle\caches\8.9\transforms\73bfe6cbdad0dfb656091f709847d1a7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+122            </intent-filter>
+123            <intent-filter>
+123-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\jueming\.gradle\caches\8.9\transforms\73bfe6cbdad0dfb656091f709847d1a7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+124                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+124-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\jueming\.gradle\caches\8.9\transforms\73bfe6cbdad0dfb656091f709847d1a7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+124-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\jueming\.gradle\caches\8.9\transforms\73bfe6cbdad0dfb656091f709847d1a7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+125            </intent-filter>
+126            <intent-filter>
+126-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\jueming\.gradle\caches\8.9\transforms\73bfe6cbdad0dfb656091f709847d1a7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+127                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+127-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\jueming\.gradle\caches\8.9\transforms\73bfe6cbdad0dfb656091f709847d1a7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+127-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\jueming\.gradle\caches\8.9\transforms\73bfe6cbdad0dfb656091f709847d1a7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+128            </intent-filter>
+129        </receiver>
+130    </application>
+131
+132</manifest>

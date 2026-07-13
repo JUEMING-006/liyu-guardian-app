@@ -1,0 +1,61 @@
+<resources>
+    <string name="app_name">离域守护</string>
+    <string name="app_slogan">老人零操作，全自动守护</string>
+    <string name="app_subtitle">老人外出安全轻预警</string>
+
+    <!-- 底部导航 -->
+    <string name="nav_home">守护</string>
+    <string name="nav_health">健康</string>
+    <string name="nav_messages">消息</string>
+    <string name="nav_profile">我的</string>
+
+    <!-- 守护首页 -->
+    <string name="home_status_safe">安全区内</string>
+    <string name="home_status_danger">已超出安全区域</string>
+    <string name="home_device_online">手环在线</string>
+    <string name="home_simulate_alert">模拟预警</string>
+    <string name="home_reset_status">恢复安全状态</string>
+    <string name="home_navigate">一键导航</string>
+    <string name="home_recent_alerts">预警记录</string>
+    <string name="home_realtime_location">实时位置</string>
+
+    <!-- 预警 -->
+    <string name="alert_title">安全预警</string>
+    <string name="alert_out_of_zone">老人已超出安全区域！系统已自动发送提醒给家属，请尽快确认老人状态。</string>
+    <string name="alert_confirm">我知道了</string>
+
+    <!-- 健康 -->
+    <string name="health_title">健康监测</string>
+    <string name="health_heart_rate">心率</string>
+    <string name="health_steps">步数</string>
+    <string name="health_blood_oxygen">血氧</string>
+    <string name="health_today">今日概览</string>
+    <string name="health_trend">趋势</string>
+
+    <!-- 消息 -->
+    <string name="messages_title">消息中心</string>
+    <string name="messages_empty">暂无预警记录</string>
+    <string name="messages_tab_alerts">预警记录</string>
+    <string name="messages_tab_forum">社区论坛</string>
+
+    <!-- 论坛 -->
+    <string name="forum_like">点赞</string>
+    <string name="forum_comment">评论</string>
+    <string name="forum_empty">暂无帖子，快来发布第一条吧</string>
+    <string name="home_switch_elderly">切换守护对象</string>
+
+    <!-- 我的 -->
+    <string name="profile_title">我的</string>
+    <string name="profile_account">账户管理</string>
+    <string name="profile_family">家庭管理</string>
+    <string name="profile_device">设备管理</string>
+    <string name="profile_notification">通知设置</string>
+    <string name="profile_privacy">隐私与安全</string>
+    <string name="profile_about">关于离域守护</string>
+
+    <!-- 设备信息 -->
+    <string name="device_battery">电量</string>
+    <string name="device_signal">信号</string>
+    <string name="device_standby">续航剩余</string>
+    <string name="device_model">智能手环 LY-01</string>
+</resources>

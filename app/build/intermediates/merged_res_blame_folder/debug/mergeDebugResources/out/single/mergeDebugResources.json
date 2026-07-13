@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "com.liyu.guardian.app-debug-53:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.liyu.guardian.app-main-55:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.liyu.guardian.app-debug-53:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.liyu.guardian.app-main-55:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.liyu.guardian.app-debug-53:/drawable_static_map.jpg.flat",
+        "source": "com.liyu.guardian.app-main-55:/drawable/static_map.jpg"
+    },
+    {
+        "merged": "com.liyu.guardian.app-debug-53:/xml_data_extraction_rules.xml.flat",
+        "source": "com.liyu.guardian.app-main-55:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.liyu.guardian.app-debug-53:/xml_backup_rules.xml.flat",
+        "source": "com.liyu.guardian.app-main-55:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.liyu.guardian.app-debug-53:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.liyu.guardian.app-main-55:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    }
+]

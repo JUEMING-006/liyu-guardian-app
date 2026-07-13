@@ -1,0 +1,4 @@
+#Thu Jul 09 22:25:45 CST 2026
+base.0=C\:\\Users\\jueming\\AppData\\Roaming\\TRAE SOLO CN\\ModularData\\ai-agent\\work-mode-projects\\6a3906d3b1a85fe26515500f\\liyu-guardian-app\\app\\build\\intermediates\\dex\\debugAndroidTest\\mergeProjectDexDebugAndroidTest\\0\\classes.dex
+path.0=0/classes.dex
+renamed.0=classes.dex

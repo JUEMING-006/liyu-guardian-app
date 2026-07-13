@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.liyu.guardian.app-mergeDebugResources-51:/values-v30/values-v30.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\jueming\\.gradle\\caches\\8.9\\transforms\\e29e2a5b20f607bc6ac323a20c1ccfbe\\transformed\\material3-release\\res\\values-v30\\values-v30.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "72",
+                        "endOffsets": "123"
+                    }
+                }
+            ]
+        }
+    ]
+}
